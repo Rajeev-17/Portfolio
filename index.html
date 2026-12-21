@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rajeev Singh, AI engineer</title>
+<meta name="description" content="Portfolio of Rajeev Singh, a full-stack developer building products with the MERN stack and AI.">
+<meta name="theme-color" content="#050505">
+<link rel="icon" type="image/png" href="assets/favicon.png?v=2">
+<link rel="apple-touch-icon" href="assets/favicon.png?v=2">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@300..700&family=Funnel+Sans:wght@300..600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#work">Skip to work</a>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top" data-t="name"></a>
+  <nav id="menu" aria-label="Main">
+    <a href="#work">Work</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Background</a>
+    <a href="#about">About</a>
+    <a class="pill" href="#contact">Get in touch</a>
+  </nav>
+  <button id="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+</header>
+
+<main>
+  <section class="hero" id="top">
+    <canvas id="portrait" aria-hidden="true"></canvas>
+    <div class="fallback" id="fallback" aria-hidden="true"></div>
+    <div class="hero-in">
+      <h1 id="headline"></h1>
+      <p class="intro" data-t="hero.intro"></p>
+      <div class="next" id="next" role="group" aria-label="Choose the last word of the headline"></div>
+    </div>
+  </section>
+
+  <section class="band" id="work">
+    <h2 class="rise">Selected work</h2>
+    <ol class="stack" id="projects"></ol>
+  </section>
+
+  <section class="band" id="skills">
+    <div class="head">
+      <h2 class="rise">Skills that work together</h2>
+      <p id="skillnote" aria-live="polite"></p>
+    </div>
+    <div class="map" id="map"></div>
+  </section>
+
+  <section class="band" id="experience">
+    <h2 class="rise">Leadership and education</h2>
+    <ol class="jobs" id="jobs"></ol>
+  </section>
+
+  <section class="band about" id="about">
+    <figure id="photo"></figure>
+    <div>
+      <h2 class="rise" data-t="about.heading"></h2>
+      <div id="abouttext"></div>
+      <dl id="facts"></dl>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <h2 class="rise" data-t="contact.heading"></h2>
+  <p data-t="contact.text"></p>
+  <div class="mail">
+    <a id="mail"></a>
+    <button type="button" id="copy">Copy email</button>
+  </div>
+  <div class="foot">
+    <span id="copyright"></span>
+    <nav id="socials" aria-label="Elsewhere"></nav>
+  </div>
+</footer>
+
+<noscript><p style="padding:24px">This page needs JavaScript to show its content.</p></noscript>
+<script defer src="js/data.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script defer src="js/portrait.js"></script>
+<script defer src="js/visuals.js"></script>
+<script defer src="js/main.js"></script>
+</body>
+</html>
