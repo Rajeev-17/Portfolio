@@ -27,14 +27,7 @@ node serve.js
 
 The site runs at `http://localhost:4173`, or the next free port. On Windows, you can also double-click `start.bat`.
 
-## Customize
 
-| To change | Edit |
-| --- | --- |
-| Text, projects, skills and links | `js/data.js` |
-| Accent colours | top of `css/style.css` |
-| Page title and description | `index.html` |
-| Photos and resume | `assets/` |
 
 ## Contact
 
